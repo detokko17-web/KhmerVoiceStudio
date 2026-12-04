@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "clone-1796359220035",
+    "name": "Komnith",
+    "khmerName": "គំនិត",
+    "type": "cloned",
+    "gender": "Male",
+    "languages": "Khmer · English",
+    "description": "A warm, clear male voice with a steady, informative cadence.",
+    "baseVoiceName": "Charon",
+    "voiceDesignPrompt": "Speak in a warm, mid-low male baritone with clear articulation, a steady conversational tempo, and an engaging, informative tone.",
+    "transcript": "តើអ្នកដឹងទេថា បច្ចេកវិទ្យា AI អាចជួយសម្រួលការងារប្រចាំថ្ងៃរបស់យើងបានច្រើនប៉ុណ្ណា",
+    "acousticTags": [
+      "Warm Baritone",
+      "Steady Cadence",
+      "Clear Articulation"
+    ],
+    "createdAt": "2026-12-04T04:40:20.035Z",
+    "sampleAudioUrl": "/api/voices/clone-1796359220035/sample"
+  }
+]
