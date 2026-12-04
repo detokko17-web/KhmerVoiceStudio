@@ -1,0 +1,53 @@
+[
+  {
+    "id": "explainer",
+    "name": "Explainer",
+    "khmerName": "ការពន្យល់ច្បាស់លាស់",
+    "summary": "Crisp, modern educational pacing with micro-pauses between key concepts.",
+    "directorPrompt": "Rewrite and adapt the script for an engaging, crystal-clear educational explainer video. Break long clauses into punchy, digestible sentences. Insert commas for natural micro-pauses, use modern accessible Khmer vocabulary (or clean bilingual Khmer-English terminology when technical terms appear), and avoid stiff literal translation.",
+    "ttsStyle": "Clear, articulate, warm, modern explainer narrator with steady medium pacing and crisp enunciation",
+    "useExpressiveModel": false,
+    "sampleScript": "តើអ្នកដឹងទេថា បច្ចេកវិទ្យា AI អាចជួយសម្រួលការងារប្រចាំថ្ងៃរបស់យើងបានច្រើនប៉ុណ្ណា? Today, let's look at three practical ways voice synthesis helps creators tell stories in both Khmer and English."
+  },
+  {
+    "id": "storytelling",
+    "name": "Storytelling",
+    "khmerName": "និទានរឿង",
+    "summary": "Warm, dramatic cadence with ellipses for suspense and natural Khmer particles.",
+    "directorPrompt": "Transform the script into an evocative, intimate Khmer storytelling performance (និទានរឿង). Soften the rhythm, insert ellipses (...) before emotional turns or suspenseful moments, weave in natural Khmer conversational particles (such as ណា៎, អើយ, មែនទេ) where appropriate, and include gentle <breath> cues between scenes.",
+    "ttsStyle": "Warm, expressive, unhurried audiobook storyteller with gentle emotional resonance, rich dynamics, and dramatic pauses",
+    "useExpressiveModel": true,
+    "sampleScript": "នៅពេលរាត្រីដ៏ស្ងប់ស្ងាត់មួយនោះ ខ្យល់ត្រជាក់បក់មកតិចៗ កាត់តាមដងទន្លេមេគង្គ... មានរឿងរ៉ាវមួយដែលអ្នកភូមិនៅតែចងចាំមិនភ្លេចឡើយ។"
+  },
+  {
+    "id": "news",
+    "name": "News Broadcast",
+    "khmerName": "ព័ត៌មានផ្លូវការ",
+    "summary": "Authoritative, poised broadcast delivery with clean clause separation.",
+    "directorPrompt": "Adapt the script into a formal, authoritative broadcast news bulletin. Maintain objective clarity, balanced sentence cadence, and formal Khmer journalistic phrasing with clear pauses at Khan (។) boundaries.",
+    "ttsStyle": "Authoritative, poised, professional broadcast news anchor with steady rhythm and high vocal clarity",
+    "useExpressiveModel": false,
+    "sampleScript": "សួស្តីទស្សនិកជន! នៅក្នុងការផ្សាយព័ត៌មានពេលល្ងាចនេះ យើងសូមនាំជូននូវរបាយការណ៍ស្តីពីការអភិវឌ្ឍហេដ្ឋារចនាសម្ព័ន្ធឌីជីថលនៅក្នុងព្រះរាជាណាចក្រកម្ពុជា។"
+  },
+  {
+    "id": "commercial",
+    "name": "Commercial Promo",
+    "khmerName": "ផ្សាយពាណិជ្ជកម្ម",
+    "summary": "Upbeat, persuasive brand delivery with strong hooks and bright energy.",
+    "directorPrompt": "Rewrite the script for a punchy, high-impact commercial voiceover. Open with a memorable hook, keep sentences rhythmic and persuasive, highlight key benefits with natural emphasis, and end with a crisp call to action.",
+    "ttsStyle": "Energetic, confident, bright commercial voice actor with persuasive warmth and upbeat tempo",
+    "useExpressiveModel": true,
+    "sampleScript": "ចាប់ផ្តើមថ្ងៃថ្មីរបស់អ្នកជាមួយកាហ្វេដ៏ឈ្ងុយឆ្ងាញ់! Crafted from highland beans, roasted fresh every morning for creators who never stop."
+  },
+  {
+    "id": "podcast",
+    "name": "Dual-Speaker Podcast",
+    "khmerName": "សន្ទនាផតខាស់",
+    "summary": "Natural two-host dialogue with conversational backchanneling and breath cues.",
+    "directorPrompt": "Convert the script into a lively two-host podcast conversation between Host A (Sokha) and Host B (Dara). Format strictly as alternating lines starting with 'Sokha:' and 'Dara:'. Include natural conversational backchanneling like |mhm| or |yeah| and light <breath> cues for realism. Keep the tone curious, warm, and authentic.",
+    "ttsStyle": "Natural, relaxed conversational podcast hosts speaking with authentic warmth and lively banter",
+    "useExpressiveModel": true,
+    "isMultiSpeaker": true,
+    "sampleScript": "Sokha: សួស្តីអ្នកទាំងអស់គ្នា! Welcome back to Phnom Penh Creative Audio.\nDara: |yeah| Today we are testing bilingual Khmer and English storytelling, and honestly, the natural pacing makes all the difference."
+  }
+]

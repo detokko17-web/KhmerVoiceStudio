@@ -1,0 +1,6 @@
+{
+  "name": "KhmerVoiceStudio",
+  "description": "AI-powered Khmer and English voiceover direction, Unicode normalization, custom voice cloning, and studio audio synthesis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
